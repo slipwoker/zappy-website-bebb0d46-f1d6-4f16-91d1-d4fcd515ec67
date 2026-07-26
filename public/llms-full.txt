@@ -2,13 +2,13 @@
 
 An online store specializing in football clothing and apparel. The business focuses on selling football-related garments, potentially including jerseys, shorts, socks, and other football gear for fans and players alike.
 
-Source: https://proxi-bebb0d46.zappy5.app
+Source: https://example.com
 
 ---
 
 ## קנה חולצות כדורגל בזול מכל הקבוצות — ProXI
 
-URL: https://proxi-bebb0d46.zappy5.app
+URL: https://example.com
 Description: חנות בגדי הכדורגל המובילה בישראל מציעה חולצות, מכנסיים וגרביים במחירים שאי אפשר לסרב להם. היכנסו עכשיו ל-ProXI והלבישו את התשוקה שלכם למגרש.
 
 קנה חולצות כדורגל בזול מכל הקבוצות — ProXI
@@ -495,7 +495,7 @@ Description: חנות בגדי הכדורגל המובילה בישראל מצי
 
 ## עצבו את הניצחון עם ביגוד כדורגל מנצח — ProXI
 
-URL: https://proxi-bebb0d46.zappy5.app/football-wear
+URL: https://example.com/football-wear
 Description: מחפשים ביגוד כדורגל שידבר את השפה של המנצחים? ב-ProXI תמצאו חולצות, מכנסיים וגרביים מכל הליגות. הצטיידו עכשיו במלתחה שתיקח אתכם הכי רחוק.
 
 עצבו את הניצחון עם ביגוד כדורגל מנצח — ProXI
@@ -819,7 +819,7 @@ Description: מחפשים ביגוד כדורגל שידבר את השפה של 
 
 ## התאימו את המידה המושלמת למשחק — ProXI
 
-URL: https://proxi-bebb0d46.zappy5.app/size-guide
+URL: https://example.com/size-guide
 Description: אל תתנו למידה לא נכונה לפגוע בסטייל שלכם על המגרש. מדריך המידות של ProXI יעזור לכם לבחור את ביגוד הכדורגל שיושב עליכם כמו כפפה. היכנסו ותתחילו למדוד נכון.
 
 התאימו את המידה המושלמת למשחק — ProXI
@@ -1196,7 +1196,7 @@ Description: אל תתנו למידה לא נכונה לפגוע בסטייל ש
 
 ## הכירו את הלב הפועם של עולם הכדורגל — ProXI
 
-URL: https://proxi-bebb0d46.zappy5.app/about
+URL: https://example.com/about
 Description: ProXI נולדה מאהבה אמיתית לכדורגל, כדי להביא לכם חולצות כדורגל בזול ובאיכות שלא מתפשרת. קראו על הסיפור שמאחורי המותג והצטרפו למשפחת האוהדים שלנו.
 
 הכירו את הלב הפועם של עולם הכדורגל — ProXI
@@ -1555,7 +1555,7 @@ ProXI מתמקדת בלבוש שעוזר לכל אחד להרגיש חלק מה�
 
 ## דברו איתנו ונבנה את ההצגה הבאה — ProXI
 
-URL: https://proxi-bebb0d46.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש לכם שאלה על חולצות כדורגל בזול או סתם בא לכם לשתף אותנו בגול המנצח? צרו קשר עם צוות ProXI עוד היום, ואנחנו נחזור אליכם מהר יותר ממסירת עומק.
 
 דברו איתנו ונבנה את ההצגה הבאה — ProXI
@@ -1964,7 +1964,7 @@ Description: יש לכם שאלה על חולצות כדורגל בזול או �
 
 ## מוצרים
 
-URL: https://proxi-bebb0d46.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - ProXI
 
 מוצרים - ProXI
@@ -2369,7 +2369,7 @@ Description: המוצרים שלנו - ProXI
 
 ## עגלת קניות
 
-URL: https://proxi-bebb0d46.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - ProXI
@@ -2616,7 +2616,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://proxi-bebb0d46.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - ProXI
@@ -3049,7 +3049,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://proxi-bebb0d46.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - ProXI
@@ -3303,7 +3303,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://proxi-bebb0d46.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - ProXI
@@ -3712,7 +3712,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://proxi-bebb0d46.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - ProXI
@@ -3983,7 +3983,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://proxi-bebb0d46.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - ProXI
@@ -4283,7 +4283,7 @@ ProXI מחויבת לשביעות רצון לקוחותיה. מדיניות זו
 
 ## פרטי המוצר
 
-URL: https://proxi-bebb0d46.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - ProXI
 
 פרטי המוצר - ProXI
@@ -4532,7 +4532,7 @@ Description: פרטי המוצר - ProXI
 
 ## מוצרים
 
-URL: https://proxi-bebb0d46.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - ProXI
 
 מוצרים - ProXI
@@ -4805,7 +4805,7 @@ Description: מוצרים - ProXI
 
 ## מדיניות פרטיות
 
-URL: https://proxi-bebb0d46.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5080,7 +5080,7 @@ ProXI ("החברה", "אנו", "שלנו") מחויבת להגן על פרטיו
 
 ## הצהרת נגישות
 
-URL: https://proxi-bebb0d46.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5364,7 +5364,7 @@ ProXI מחויבת להנגיש את השירותים לכלל הציבור. א�
 
 ## תנאי שימוש
 
-URL: https://proxi-bebb0d46.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5667,7 +5667,7 @@ ProXI מספקת Sports Fashion E-commerce דרך האתר. השירותים כ�
 
 ## תודה שפניתם אלינו | ProXI
 
-URL: https://proxi-bebb0d46.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: ProXI - תודה שפניתם אלינו | ProXI
 
 תודה שפניתם אלינו | ProXI
