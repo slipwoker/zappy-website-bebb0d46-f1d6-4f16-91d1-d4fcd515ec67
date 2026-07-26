@@ -1,0 +1,108 @@
+# ProXI — Generative Engine Optimization Map
+
+> An online store specializing in football clothing and apparel. The business focuses on selling football-related garments, potentially including jerseys, shorts, socks, and other football gear for fans and players alike.
+
+---
+
+## Pages
+
+### דף הבית
+https://proxi-bebb0d46.zappy5.app
+חנות בגדי הכדורגל המובילה בישראל מציעה חולצות, מכנסיים וגרביים במחירים שאי אפשר לסרב להם. היכנסו עכשיו ל-ProXI והלבישו את התשוקה שלכם למגרש.
+
+### ביגוד כדורגל
+https://proxi-bebb0d46.zappy5.app/football-wear
+מחפשים ביגוד כדורגל שידבר את השפה של המנצחים? ב-ProXI תמצאו חולצות, מכנסיים וגרביים מכל הליגות. הצטיידו עכשיו במלתחה שתיקח אתכם הכי רחוק.
+
+### מדריך מידות
+https://proxi-bebb0d46.zappy5.app/size-guide
+אל תתנו למידה לא נכונה לפגוע בסטייל שלכם על המגרש. מדריך המידות של ProXI יעזור לכם לבחור את ביגוד הכדורגל שיושב עליכם כמו כפפה. היכנסו ותתחילו למדוד נכון.
+
+### אודות ProXI
+https://proxi-bebb0d46.zappy5.app/about
+ProXI נולדה מאהבה אמיתית לכדורגל, כדי להביא לכם חולצות כדורגל בזול ובאיכות שלא מתפשרת. קראו על הסיפור שמאחורי המותג והצטרפו למשפחת האוהדים שלנו.
+
+### צור קשר
+https://proxi-bebb0d46.zappy5.app/contact
+יש לכם שאלה על חולצות כדורגל בזול או סתם בא לכם לשתף אותנו בגול המנצח? צרו קשר עם צוות ProXI עוד היום, ואנחנו נחזור אליכם מהר יותר ממסירת עומק.
+
+### Products
+https://proxi-bebb0d46.zappy5.app/products
+המוצרים שלנו - ProXI
+
+### Cart
+https://proxi-bebb0d46.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://proxi-bebb0d46.zappy5.app/checkout
+תשלום
+
+### Login
+https://proxi-bebb0d46.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://proxi-bebb0d46.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://proxi-bebb0d46.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://proxi-bebb0d46.zappy5.app/product/:slug
+פרטי המוצר - ProXI
+
+### Category
+https://proxi-bebb0d46.zappy5.app/category/:slug
+מוצרים - ProXI
+
+### תודה שפניתם אלינו | ProXI
+https://proxi-bebb0d46.zappy5.app/thank-you
+ProXI - תודה שפניתם אלינו | ProXI
+
+## Legal & Policy
+
+### Privacy Policy
+https://proxi-bebb0d46.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://proxi-bebb0d46.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://proxi-bebb0d46.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About ProXI
+An online store specializing in football clothing and apparel. The business focuses on selling football-related garments, potentially including jerseys, shorts, socks, and other football gear for fans and players alike.
+
+## Target Audience
+- חובבי כדורגל צעירים
+- הורים לשחקני כדורגל צעירים
+- שחקני ליגות חובבים
+
+## Industry
+Sports Fashion E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://proxi-bebb0d46.zappy5.app/sitemap.xml
+- Robots: https://proxi-bebb0d46.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://proxi-bebb0d46.zappy5.app/llms-full.txt
+- Products (JSON): https://proxi-bebb0d46.zappy5.app/products.json
+- Products (Google Merchant RSS): https://proxi-bebb0d46.zappy5.app/product-feed.xml
